@@ -1,6 +1,6 @@
 pkgname=curl
-pkgver=8.15.0
-pkgrel=2
+pkgver=8.16.0
+pkgrel=3
 pkgdesc="command line tool and library for transferring data with URLs"
 arch=('x86_64')
 url="https://curl.se/"
@@ -19,7 +19,7 @@ depends=(
     'zstd'
 )
 source=(https://curl.se/download/${pkgname}-${pkgver}.tar.xz)
-sha256sums=(6cd0a8a5b126ddfda61c94dc2c3fc53481ba7a35461cf7c5ab66aa9d6775b609)
+sha256sums=(40c8cddbcb6cc6251c03dea423a472a6cea4037be654ba5cf5dec6eb2d22ff1d)
 
 build() {
     cd ${pkgname}-${pkgver}
